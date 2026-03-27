@@ -1,5 +1,5 @@
 
-# KubeFlowOps – ECR Image Push & EKS Deployment
+# Dockerized Application Deployment on AWS EKS with Rolling Updates⁠
 
 ## Overview
 This project demonstrates how to:
